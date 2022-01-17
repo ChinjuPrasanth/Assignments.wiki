@@ -6,3 +6,5 @@
 
 1. Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress.com.
 
+
+
