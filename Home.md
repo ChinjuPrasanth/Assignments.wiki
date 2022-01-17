@@ -8,7 +8,9 @@
 
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
 
-1. Open the WordPress Login link from the search list.
+1. Open the WordPress Login link from the search list then click on Login link appearing at the top right corner of the page.
+
+![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
 
 
 
