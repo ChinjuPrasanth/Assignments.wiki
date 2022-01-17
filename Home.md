@@ -12,6 +12,9 @@
 
 ![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
 
+1. Login page will get opened, now you have to type your Username,Password and Email id to create an account in WordPress.com.
+![Login Window](https://github.com/ChinjuPrasanth/Assignments/blob/main/02Login.jpg)
+
 
 
 
