@@ -85,18 +85,22 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ### **Launch your site**
 * Goto My Home and click the option "Launch your site to the world".
 ![Launch site](https://github.com/ChinjuPrasanth/Assignments/blob/main/10%20Launch%20your%20site.jpg)
-#### **Choose Domain & Skip Purchase**
+### **Choose Domain & Skip Purchase**
 * When you launch your site again it will ask for the domain name, Choose "Skip Purchase" option.
 
 ![Skip purchase(https://github.com/ChinjuPrasanth/Assignments/blob/main/11%20choose%20domain.jpg)
 
-#### **Choose a plan**
+### **Choose a plan**
 * Select the option, "Start with a free site". Your site get launched successfully.
 ![Choose plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/12Choose%20a%20plan.jpg)
 
 ![Launched](https://github.com/ChinjuPrasanth/Assignments/blob/main/13%20Launch%20site.jpg)
-##### **To Create Menus**
-* From the Home page, select Appearance-Customize then choose Menus. select "Create Menus" option.
+### **To Create Menus**
+* From the Home page, select Appearance-Customize then choose Menus. select "Create New Menus" option.
+
+![Create menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.1%20Create%20new%20menu.jpg)
+### **Naming Menus**
+* Type "Top Main Menu" at the Menu Name textbox and select the option "Primary".
 
 
 
