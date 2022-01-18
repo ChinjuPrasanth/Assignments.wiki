@@ -86,9 +86,8 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Goto My Home and click the option "Launch your site to the world".
 ![Launch site](https://github.com/ChinjuPrasanth/Assignments/blob/main/10%20Launch%20your%20site.jpg)
 #### Choose Domain
-* When you launch your site again it will ask for the domain name.
-* Choose "Skip Purchase" option.
-
+* When you launch your site again it will ask for the domain name, Choose "Skip Purchase" option.
+![Skip purchase](https://github.com/ChinjuPrasanth/Assignments/blob/main/11%20choose%20domain.jpg)
 
 
 
