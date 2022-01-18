@@ -27,6 +27,9 @@
 # **Dashboard of the site**
 * When you first login to the account you can see a page like this:
 ![Dashboard](https://github.com/ChinjuPrasanth/Assignments/blob/main/05Dashboard.jpg)
+# **Site Name**
+* Click on **Name your Site** and type a title for your site for eg: **Blogging Journey**
+
 
 
 
