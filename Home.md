@@ -62,38 +62,12 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ### **Blog page**
 ![Blog Page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.8%20BlogPage.jpg)
 ### **Contact page**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
 # **Changing the Design of the page**
 * To change the design of the page goto home page and select "Appearance" option and click on "Customize".
-
 ![Customize](https://github.com/ChinjuPrasanth/Assignments/blob/main/09%20Appearance-customize.jpg)
-
-
-* select the "Menus" option in "customize".
+* select the "Menus" option in "customize"
 ![Menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
-* Select Primary option and choose add items, there you can add all the pages you have created.
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.3%20add%20item.jpg)
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.4%20add%20items.jpg)
-* Choose the "Reorder" option to arrange the pages.
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.5%20reorder.jpg)
-
 
 
 
