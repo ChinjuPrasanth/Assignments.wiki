@@ -78,6 +78,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 
 
+
 # **Changing the Design of the page**
 * To change the design of the page goto home page and select "Appearance" option and click on "Customize".
 
