@@ -12,13 +12,14 @@
 # **Login Page**
 * Login page will get opened, now you have to type your Username,Password and a valid Email id that has not already been for creating a WordPress account.
 * If you need an email address for use with wordpress, there are many email services to choose from.
-* Pick a username in the second textbix. This should be just an unique as your email address.
+* Pick a username in the second textbox. This should be just an unique as your email address.
 * Finally, enter a strong password that is hard to guess. If you are afraid of remembering the password, store it in a password manager.
 * Select create your account button, after filling out all the textboxes.
 ![Login Window](https://github.com/ChinjuPrasanth/Assignments/blob/main/02Login.jpg)
 # **Choose your Domain name**
-* You need to enter your Blog information like **Site name**. 
-* Using this site name, people can able to visit your site.
+* Choose a domain name which is recommended automatically and you should choose the **free** option. 
+
+
 ![Domain Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/03Domain%20name.jpg)
 # **Choose a Plan**
 * You have to select **"Start with a free site"** link.
