@@ -91,7 +91,10 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Skip purchase(https://github.com/ChinjuPrasanth/Assignments/blob/main/11%20choose%20domain.jpg)
 
 #### **Choose a plan**
-* Select the option, "Start with a free site".
+* Select the option, "Start with a free site". Your site get launched successfully.
+![Choose plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/12Choose%20a%20plan.jpg)
+
+
 
 
 
