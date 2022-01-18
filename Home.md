@@ -70,6 +70,10 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Select Menus option from the customize.
 
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
+* Select Primary
+
+![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
+
 
 
 
