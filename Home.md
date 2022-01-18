@@ -4,6 +4,8 @@
 
  **Guidelines to Publish a Blog on WordPress.com**
 
+_To start your blogging journey, you can use the WordPress.com website. These are the steps to create a new blog and start writing:_
+
 # **Search for WordPress.com**
 * Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress.com.
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
@@ -28,7 +30,8 @@
 * When you first login to the account you can see a page like this:
 ![Dashboard](https://github.com/ChinjuPrasanth/Assignments/blob/main/05Dashboard.jpg)
 # **Site Name**
-* Click on **Name your Site** and type a title for your site for eg: **Blogging Journey**
+* Click on **Name your Site** and type a title for your site for eg: **Blogging Journey** and click on save it.
+![Name your site](https://github.com/ChinjuPrasanth/Assignments/blob/main/06Site%20Name.jpg)
 
 
 
