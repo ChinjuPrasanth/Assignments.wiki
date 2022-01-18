@@ -106,6 +106,9 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ### **Adding Menu items**
 * Choose the menu items which you want to add in your home page, reorder it and save the changes.
 
+![Add menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.3%20Add%20menu%20items.jpg)
+### **Blog Page**
+* Your final Blog page is ready, Now you can edit the contents in it.
 
 
 
