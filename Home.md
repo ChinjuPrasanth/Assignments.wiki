@@ -72,6 +72,13 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * select the "Menus" option in "customize".
 ![Menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
 * Select Primary option and choose add items, there you can add all the pages you have created.
+![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
+![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.3%20add%20item.jpg)
+![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.4%20add%20items.jpg)
+* Choose the "Reorder" option to arrange the pages.
+![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.5%20reorder.jpg)
+
+
 
 
 
