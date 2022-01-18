@@ -57,14 +57,21 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Select the "Publish Option to publish a page in which you have created.
 ![Publishing services page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.6%20Publich%20Service%20Page.jpg)
 * The same way you can create and publish Blog page, Portfolio page and Contact page as given below:
-### Portfolio page
+### **Portfolio page**
 ![Portfolio page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.7%20Public%20Portfolio%20page.jpg)
-### Blog page
+### **Blog page**
 ![Blog Page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.8%20BlogPage.jpg)
-### Contact page
+### **Contact page**
 ![Contact page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
 # **Changing the Design of the page**
 * To change the design of the page goto home page and select "Appearance" option and click on "Customize".
+
+![Customize](https://github.com/ChinjuPrasanth/Assignments/blob/main/09%20Appearance-customize.jpg)
+
+
+* select the "Menus" option in "customize".
+![Menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
+* Select Primary option and choose add items, there you can add all the pages you have created.
 
 
 
