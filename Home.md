@@ -94,6 +94,10 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Select the option, "Start with a free site". Your site get launched successfully.
 ![Choose plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/12Choose%20a%20plan.jpg)
 
+![Launched](https://github.com/ChinjuPrasanth/Assignments/blob/main/13%20Launch%20site.jpg)
+##### **To Create Menus**
+* From the Home page, select Appearance-Customize then choose Menus. select "Create Menus" option.
+
 
 
 
