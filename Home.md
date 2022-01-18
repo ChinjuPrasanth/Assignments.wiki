@@ -73,6 +73,8 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Select Primary
 
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
+* Add item
+![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.3%20add%20item.jpg)
 
 
 
