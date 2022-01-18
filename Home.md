@@ -63,6 +63,10 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Blog Page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.8%20BlogPage.jpg)
 ### Contact page
 ![Contact page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
+# **Changing the Design of the page**
+* To change the design of the page goto home page and select "Appearance" option and click on "Customize".
+
+
 
 
 
