@@ -110,7 +110,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ### **Blog Page**
 * Your final Blog page is ready, Now you can edit the contents in it.
 
-
+![Blog](https://github.com/ChinjuPrasanth/Assignments/blob/main/15%20Blog%20Page.jpg)
 
 
 
