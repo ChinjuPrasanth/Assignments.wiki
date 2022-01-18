@@ -1,4 +1,9 @@
+# **TABLE OF CONTENTS**
+[Search for WordPress.com](#Search-for-WordPress.com)
 
+[Login Page](#Login-Page)
+
+[Choose your Domain name](#Choose-your-Domain-name)
 
 
 
