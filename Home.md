@@ -24,6 +24,9 @@
 # **Choose a Plan**
 * You have to select **"Start with a free site"** link.
 ![Choose a plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/04Plan.jpg)
+# **Dashboard of the site**
+* When you first login to the account you can see a page like this:
+
 
 
 
