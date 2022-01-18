@@ -32,6 +32,15 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 # **Site Name**
 * Click on **Name your Site** and type a title for your site for eg: **Blogging Journey** and click on save it.
 ![Name your site](https://github.com/ChinjuPrasanth/Assignments/blob/main/06Site%20Name.jpg)
+# **Confirm your Email id**
+* Login to your email id and click on the verification mail send from wordpress then you can see the **confirm your email now**.
+* This step is only for confirming your email id.
+![Email Confirmation](https://github.com/ChinjuPrasanth/Assignments/blob/main/07%20Confirm%20Emailid.jpg)
+# **Adding New Pages**
+* To add new pages to your site, click on **Pages** option appearing on the left pane and **"select Add new pages option"** as shown below:
+![Adding new pages](https://github.com/ChinjuPrasanth/Assignments/blob/main/08%20Add%20New%20Pages.jpg)
+
+
 
 
 
