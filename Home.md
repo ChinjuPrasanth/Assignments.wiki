@@ -46,10 +46,23 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ## **Creating About me page**
 * Click on "Add New page" and select About me page layout as below:
 ![About me page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
-## **Publish a page**
+## **Publishing About me page**
 * When you select the layout for your page, on the right side corner your can see the public option.
 * Select "Publish option" , the page will get published.
 ![Publishing a page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.4%20Publish.jpg)
+## **Creating Services Page**
+* To create a Services page, select Add new page and from the left pane choose Services.
+![Service page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.5Service%20page.jpg)
+## **Publishing Services page**
+* Select the "Publish Option to publish a page in which you have created.
+![Publishing services page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.6%20Publich%20Service%20Page.jpg)
+* The same way you can create and publish Blog page, Portfolio page and Contact page as given below:
+### Portfolio page
+![Portfolio page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.7%20Public%20Portfolio%20page.jpg)
+### Blog page
+![Blog Page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.8%20BlogPage.jpg)
+### Contact page
+![Contact page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
 
 
 
