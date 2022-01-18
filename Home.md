@@ -100,8 +100,11 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Create menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.1%20Create%20new%20menu.jpg)
 ### **Naming Menus**
-* Type "Top Main Menu" at the Menu Name textbox and select the option "Primary".
+* Type "Top Main Menu" at the Menu Name textbox and select the option "Primary"and click on "Next".
 
+![Menu Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.2%20Menu%20name.jpg)
+### **Adding Menu items**
+* Choose the menu items which you want to add in your home page, reorder it and save the changes.
 
 
 
