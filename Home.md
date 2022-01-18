@@ -27,13 +27,15 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * You have to select **"Start with a free site"** link.
 ![Choose a plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/04Plan.jpg)
 # **Dashboard of the site**
-* When you first login to the account you can see a page like this:
+* The Dashboard is the first screen you see when you log into the administration area of your blog.
+* The main idea of the dashboard is to give you a place where you can get an at-a-glance overview of what's happening with you blog.
+* Once you first login to the account you can see the dashboard:
 ![Dashboard](https://github.com/ChinjuPrasanth/Assignments/blob/main/05Dashboard.jpg)
 # **Site Name**
 * Click on **Name your Site** and type a title for your site for eg: **Blogging Journey** and click on save it.
 ![Name your site](https://github.com/ChinjuPrasanth/Assignments/blob/main/06Site%20Name.jpg)
 # **Confirm your Email id**
-* Login to your email id and click on the verification mail send from wordpress then you can see the **confirm your email now**.
+* Once you complete the sign up go to your email and click on the email confirmation from wordpress to activate your account.
 * This step is only for confirming your email id.
 ![Email Confirmation](https://github.com/ChinjuPrasanth/Assignments/blob/main/07%20Confirm%20Emailid.jpg)
 # **Adding New Pages**
