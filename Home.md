@@ -79,8 +79,13 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.3%20add%20item.jpg)
 
 * After adding all the pages, now you can reorder the pages.
+
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.4%20add%20items.jpg)
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.5%20reorder.jpg)
+### **Launch your site**
+* Goto My Home and click the option "Launch your site to the world".
+
+
 
 
 
