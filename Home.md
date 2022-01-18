@@ -38,7 +38,18 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Email Confirmation](https://github.com/ChinjuPrasanth/Assignments/blob/main/07%20Confirm%20Emailid.jpg)
 # **Adding New Pages**
 * To add new pages to your site, click on **Pages** option appearing on the left pane and **"select Add new pages option"** as shown below:
+* By selecting the option "Add New Pages", you can add any number of pages to your site.
 ![Adding new pages](https://github.com/ChinjuPrasanth/Assignments/blob/main/08%20Add%20New%20Pages.jpg)
+##  **Adding Layout for Pages**
+* To add page layouts click on "Add Pages", there you can select any layout for your page.
+![Page layout](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
+## **Creating About me page**
+* Click on "Add New page" and select About me page layout as below:
+![About me page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
+## **Publish a page**
+* When you select the layout for your page, on the right side corner your can see the public option.
+* Select "Publish option" , the page will get published.
+![Publishing a page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.4%20Publish.jpg)
 
 
 
