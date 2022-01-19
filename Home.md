@@ -1,11 +1,55 @@
 # **TABLE OF CONTENTS**
 [INTRODUCTION TO WORDPRESS.COM](#INTRODUCTION-TO-WORDPRESS-.COM)
 
-[Search for WordPress.com](#Search-for-WordPress-.com)
+[SEARCH FOR WORDPRESS LOGIN](#SEARCH-FOR-WORDPRESS-LOGIN)
 
-[Login Page](#Login-Page)
+[LOGIN PAGE](#LOGIN-PAGE)
 
-[Choose your Domain name](#Set-up-a-Domain-name)
+[SET UP A DOMAIN NAME](#SET-UP-A-DOMAIN-NAME)
+
+[SETTING UP A PLAN](#SETTING-UP-A-PLAN)
+
+[SITE DASHBOARD](#SITE-DASHBOARD)
+
+[NAMING A SITE](#NAMING-A-SITE)
+
+[EMAIL ID CONFIRMATION](#EMAIL-ID-CONFIRMATION)
+
+[TO ADD NEW PAGES](#TO-ADD-NEW-PAGES)
+
+[ADD PAGE LAYOUT](#ADD-PAGE-LAYOUT)
+
+[TO CREATE ABOUT ME PAGE](#TO-CREATE-ABOUT-ME-PAGE)
+
+[PUBLISHING ABOUT ME PAGE](#PUBLISHING-ABOUT-ME-PAGE)
+
+[TO CREATE SERVICE PAGE](#TO-CREATE-SERVICE-PAGE)
+
+[PUBLISHING SERVICE PAGE](#PUBLISHING-SERVICE-PAGE)
+
+[CREATING PORTFOLIO PAGE](#CREATING-PORTFOLIO-PAGE)
+
+[BLOG PAGE](#BLOG-PAGE)
+
+[CONTACT PAGE](#CONTACT-PAGE)
+
+[TO CHANGE THE DESIGN OF THE PAGE](#TO-CHANGE-THE-DESIGN-OF-THE-PAGE)
+
+[LAUNCH YOUR SITE](#LAUNCH-YOUR-SITE)
+
+[SET UP DOMAIN & SKIP PURCHASES](#SET-UP-DOMAIN-&-SKIP-PURCHASES)
+
+[SETTING UP PLAN](#SETTING-UP-PLAN)
+
+[MENUS CREATION](#MENUS-CREATION)
+
+[NAMING MENUS](#NAMING-MENUS)
+
+[ADDING MENU ITEMS](#ADDING-MENU-ITEMS)
+
+[BLOG PAGE](#BLOG-PAGE)
+
+[REFERENCES](#REFERENCES)
 
 
 
@@ -21,7 +65,7 @@
 
 _To start your blogging journey, you can use the WordPress.com website. These are the steps to create a new blog and start writing:_
 
-# **SEARCH FOR WORDPRESS.COM**
+# **SEARCH FOR WORDPRESS LOGIN**
 * Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress.com.
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
 * Open the WordPress Login link from the search list then click on Login link appearing at the top right corner of the page.
@@ -53,7 +97,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Once you complete the sign up go to your email and click on the email confirmation from wordpress to activate your account.
 * This step is only for confirming your email id.
 ![Email Confirmation](https://github.com/ChinjuPrasanth/Assignments/blob/main/07%20Confirm%20Emailid.jpg)
-# **ADDING NEW PAGES**
+# **TO ADD NEW PAGES**
 * To add new pages to your site, click on **Pages** option appearing on the left pane and **"select Add new pages option"** as shown below:
 * By selecting the option "Add New Pages", you can add any number of pages to your site.
 ![Adding new pages](https://github.com/ChinjuPrasanth/Assignments/blob/main/08%20Add%20New%20Pages.jpg)
@@ -79,26 +123,26 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ### **BLOG PAGE**
 ![Blog Page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.8%20BlogPage.jpg)
 ### **CONTACT PAGE**
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
-# **Changing the Design of the page**
+![Contact](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
+# **TO CHANGE THE DESIGN OF THE PAGE**
 * To change the design of the page goto home page and select "Appearance" option and click on "Customize".
 
 ![Customize](https://github.com/ChinjuPrasanth/Assignments/blob/main/09%20Appearance-customize.jpg)
 * Select Menus option from the customize.
 
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
+![Menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
 * Select "Primary" from the "Menus" option.
 * Choose "Add item", then add all the pages you have created.
 
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
+![Add Menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
 
 
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.3%20add%20item.jpg)
+![Menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.3%20add%20item.jpg)
 
 * After adding all the pages, now you can reorder the pages.
 
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.4%20add%20items.jpg)
-![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.5%20reorder.jpg)
+![Items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.4%20add%20items.jpg)
+![Reorder](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.5%20reorder.jpg)
 # **LAUNCH YOUR SITE**
 * Goto My Home and click the option "Launch your site to the world".
 ![Launch site](https://github.com/ChinjuPrasanth/Assignments/blob/main/10%20Launch%20your%20site.jpg)
@@ -128,6 +172,9 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Your final Blog page is ready, Now you can edit the contents in it.
 
 ![Blog](https://github.com/ChinjuPrasanth/Assignments/blob/main/15%20Blog%20Page.jpg)
+
+# **REFERENCES**
+[Tutorial](https://www.youtube.com/watch?v=RICGCBCyrG0&t=3009s)
 
 
 
