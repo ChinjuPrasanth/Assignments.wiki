@@ -53,9 +53,9 @@
 
 
 
- **Guidelines to Publish a Blog on WordPress.com**
+ # **_Guidelines to Publish a Blog on WordPress.com_**
 # **INTRODUCTION TO WORDPRESS**
-1.  WordPress is free and open-source platform and it is referred to as a Content Management System (CMS).
+1. WordPress is free and open-source platform and it is referred to as a **Content Management System (CMS)**.
 1. It presents the maximum incredible way of making websites and blogs.
 1. The most important feature of wordpress is that you can create a dynamic website with no programming and design skill.
 1. It is Multilingual, which permits users to translate their content in their own language.
@@ -66,12 +66,13 @@
 _To start your blogging journey, you can use the WordPress.com website. These are the steps to create a new blog and start writing:_
 
 # **SEARCH FOR WORDPRESS LOGIN**
-* Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress.com.
+* Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress.com to get the login website.
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
-* Open the WordPress Login link from the search list then click on Login link appearing at the top right corner of the page.
+* Click on Login link appearing at the top right corner of the page.
 ![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
 # **LOGIN PAGE**
 * Login page will get opened, now you have to type your Username,Password and a valid Email id that has not already been for creating a WordPress account.
+## _Steps to create an account in wordpress_
 * If you need an email address for use with wordpress, there are many email services to choose from.
 * Pick a username in the second textbox. This should be just an unique as your email address.
 * Finally, enter a strong password that is hard to guess. If you are afraid of remembering the password, store it in a password manager.
