@@ -167,24 +167,25 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * The Customize window will get opened and then choose **"Menus"** option for creating Menu tabs to your site.
 
 ![Menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
-* Now you can see a textbox to enter the **"Menu Name"** for eg: I have written menu name as "Top Main Menu". 
-* Then you can see the Menu Locations, there you can find a checkbox named "Primary", check the primary option.
-* Click on  "Add item", then add all the pages you have created. 
+* There are two ways for creating menus:
+1. You can click on **Primary** to add pages.
+1. Also you can click on ** Create New Menu** button for creating page links to your site.
 
 ![Add Menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
 
 # **MENUS CREATION**
-* From the Home page, select Appearance-Customize then choose Menus. select "Create New Menus" option.
+* When you click on "Create New Menus" option as shown below:
 
 ![Create menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.1%20Create%20new%20menu.jpg)
 
 ## **NAMING MENUS**
-* Type "Top Main Menu" at the Menu Name textbox and select the option "Primary"and click on "Next".
+* Enter the **Menu Name** (for eg:"Top Main Menu") and check the option "Primary" then click on "Next" button.
 
 ![Menu Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.2%20Menu%20name.jpg)
 
 ## **ADDING MENU ITEMS**
-* Choose the menu items which you want to add in your home page, reorder it and save the changes.
+1. By clicking on **Add item** button, now start adding the page links to your website.
+1. After adding all page links either you can choose Reorder button or drag and drop to reorder the page links.
 
 ![Add menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.3%20Add%20menu%20items.jpg)
 
