@@ -210,7 +210,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Select the option, "Start with a free site". Your site get launched successfully.
 ![Choose plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/12Choose%20a%20plan.jpg)
 
-* Your site has been succesfully launched.
+* Your site has been successfully launched.
 
 ![Launched](https://github.com/ChinjuPrasanth/Assignments/blob/main/13%20Launch%20site.jpg)
 
