@@ -43,7 +43,7 @@
 
 [LAUNCH YOUR SITE](#LAUNCH-YOUR-SITE)
 
-[SET UP DOMAIN & SKIP PURCHASES](#SET-UP-DOMAIN-&-SKIP-PURCHASES)
+[SET UP DOMAIN AND SKIP PURCHASES](#SET-UP-DOMAIN-AND-SKIP-PURCHASES)
 
 [SETTING UP PLAN](#SETTING-UP-PLAN)
 
@@ -201,7 +201,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Launch site](https://github.com/ChinjuPrasanth/Assignments/blob/main/10%20Launch%20your%20site.jpg)
 
-### **SET UP DOMAIN & SKIP PURCHASES**
+### **SET UP DOMAIN AND SKIP PURCHASES**
 * When you launch your site again it will ask for the domain name, Choose "Skip Purchase" option.
 
 ![Skip purchase](https://github.com/ChinjuPrasanth/Assignments/blob/main/11%20choose%20domain.jpg)
