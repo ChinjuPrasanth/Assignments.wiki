@@ -134,7 +134,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * After selecting the layout for your page, on the right side corner your can see the **publish** option.
 * Select **Publish** option , then the page will get published.
 
-![Publishing a page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.4%20Publish.jpg)
+![Publishing a page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.4%20publishing.jpg)
 
 ## **TO CREATE SERVICE PAGE**
 * To create a Services page, select Add new page and from the left pane choose Services.
