@@ -120,7 +120,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Adding new pages](https://github.com/ChinjuPrasanth/Assignments/blob/main/08%20Add%20New%20Pages.jpg)
 
-## ** ADD PAGE LAYOUT**
+## **ADD PAGE LAYOUT**
 * To add page layouts click on "Add Pages", there you can select any layout for your page.
 
 ![Page layout](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
