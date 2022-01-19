@@ -1,5 +1,5 @@
 # **TABLE OF CONTENTS**
-[INTRODUCTION TO WORDPRESS.COM](#INTRODUCTION-TO-WORDPRESS-.COM)
+[INTRODUCTION TO WORDPRESS](#INTRODUCTION-TO-WORDPRESS)
 
 [SEARCH FOR WORDPRESS LOGIN](#SEARCH-FOR-WORDPRESS-LOGIN)
 
@@ -54,7 +54,7 @@
 
 
  **Guidelines to Publish a Blog on WordPress.com**
-# **INTRODUCTION TO WORDPRESS.COM**
+# **INTRODUCTION TO WORDPRESS**
 1.  WordPress is free and open-source platform and it is referred to as a Content Management System (CMS).
 1. It presents the maximum incredible way of making websites and blogs.
 1. The most important feature of wordpress is that you can create a dynamic website with no programming and design skill.
@@ -174,7 +174,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Blog](https://github.com/ChinjuPrasanth/Assignments/blob/main/15%20Blog%20Page.jpg)
 
 # **REFERENCES**
-[Tutorial](https://www.youtube.com/watch?v=RICGCBCyrG0&t=3009s)
+[Introduction to WordPress Tutorial](https://www.youtube.com/watch?v=RICGCBCyrG0&t=3009s)
 
 
 
