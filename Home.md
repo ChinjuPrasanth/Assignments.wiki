@@ -99,12 +99,12 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 # **HOME PAGE**
 * The HOME PAGE is the first screen you see when you log into the administration area of your blog.
 * The main idea of the dashboard is to give you a place where you can get an at-a-glance overview of what's happening with your blog.
-* Once you first login to the account you can see the home page:
+* Once you first login to the account click on **Name your Site** button as shown below:
 
-![Dashboard](https://github.com/ChinjuPrasanth/Assignments/blob/main/05Dashboard.jpg)
+![Dashboard](https://github.com/ChinjuPrasanth/Assignments/blob/main/05Home%20page.jpg)
 
 ## **NAMING A SITE**
-* Click on **Name your Site** and type a title for your site for eg: **Blogging Journey** and click on save it.
+* When you click on **Name your Site** button the next window appearing is **General Settings** where you can enter the **Site Title** and after entering the title then click on **Save Settings** button to save the changes.
 
 ![Name your site](https://github.com/ChinjuPrasanth/Assignments/blob/main/06Site%20Name.jpg)
 
@@ -115,12 +115,12 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Email Confirmation](https://github.com/ChinjuPrasanth/Assignments/blob/main/07%20Confirm%20Emailid.jpg)
 
 # **TO ADD NEW PAGES**
-* To add new pages to your site, click on **Pages** option appearing on the left pane and **"select Add new pages option"** as shown below:
-* By selecting the option "Add New Pages", you can add any number of pages to your site.
+* To add new pages to your site, goto **Pages** option appearing on the left pane and select **Add new** option as shown below:
+* By selecting the option "Add New" option, you can add any number of pages to your site.
 
 ![Adding new pages](https://github.com/ChinjuPrasanth/Assignments/blob/main/08%20Add%20New%20Pages.jpg)
 
-##  ** ADD PAGE LAYOUT**
+## ** ADD PAGE LAYOUT**
 * To add page layouts click on "Add Pages", there you can select any layout for your page.
 
 ![Page layout](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
