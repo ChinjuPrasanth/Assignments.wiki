@@ -75,7 +75,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
 
 # **LOGIN PAGE**
-* Login page will get opened, now you have to type your Username,Password and a valid Email id that has not already been for creating a WordPress account.
+* Login page will get opened, now you have to type your Username,Password and a valid Email id that has not already been used for creating a WordPress account.
 
 ## _Steps to create an account in wordpress_
 * If you need an email address for use with wordpress, there are many email services to choose from and check the availability of the email.
