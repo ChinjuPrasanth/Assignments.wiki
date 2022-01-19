@@ -126,27 +126,27 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Page layout](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
 
 ## **TO CREATE ABOUT ME PAGE**
-* Click on "Add New page" and select About me page layout as below:
+* Click on "**Add New Pages**" and select About me page layout as below:
 
 ![About me page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.2%20About.jpg)
 
 ## **PUBLISHING ABOUT ME PAGE**
-* After selecting the layout for your page, on the right side corner your can see the **publish** option.
+* After selecting the layout for your page, on the right side corner you can see the **publish** option.
 * Select **Publish** option , then the page will get published.
 
 ![Publishing a page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.4%20publishing.jpg)
 
 ## **TO CREATE SERVICE PAGE**
-* To create a Services page, select Add new page and from the left pane choose Services.
+* To create a Services page, select **Add new pages** and from the left pane choose Services.
 
 ![Service page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.5Service%20page.jpg)
 
 ## **PUBLISHING SERVICE PAGE**
-* Select the "Publish Option to publish a page in which you have created.
+* Select the **"Publish"** Option to publish a page in which you have created.
 
 ![Publishing services page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.6%20Publich%20Service%20Page.jpg)
 
-* The same way you can create and publish Blog page, Portfolio page and Contact page as given below:
+* The same way you can create and publish: Blog page, Portfolio page and Contact page as given below:
 
 ### **CREATING PORTFOLIO PAGE**
 
@@ -164,11 +164,12 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * To change the design of the page goto home page and select "Appearance" option and click on "Customize".
 
 ![Customize](https://github.com/ChinjuPrasanth/Assignments/blob/main/09%20Appearance-customize.jpg)
-* Select Menus option from the customize.
+* The Customize window will get opened and then choose **"Menus"** option for creating Menu tabs to your site.
 
 ![Menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.1%20menus.jpg)
-* Select "Primary" from the "Menus" option.
-* Choose "Add item", then add all the pages you have created.
+* Now you can see a textbox to enter the **"Menu Name"** for eg: I have written menu name as "Top Main Menu". 
+* Then you can see the Menu Locations, there you can find a checkbox named "Primary", check the primary option.
+* Click on  "Add item", then add all the pages you have created. 
 
 ![Add Menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
 
