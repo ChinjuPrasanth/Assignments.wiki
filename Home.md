@@ -66,11 +66,11 @@
 _To start your blogging journey, you can use the WordPress.com website. These are the steps to create a new blog and start writing:_
 
 # **SEARCH FOR WORDPRESS LOGIN**
-* Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress.com to get the login website.
+* Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress login to get the login website.
 
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
 
-* This is the Login page, Click on the Login link appearing at the top right corner of the page to create an account.
+* Now you can see the Startup page, Click on the Login link appearing at the top right corner of the page to create an account.
 
 ![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
 
