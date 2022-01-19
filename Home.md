@@ -35,19 +35,19 @@
 
 [TO CHANGE THE DESIGN OF THE PAGE](#TO-CHANGE-THE-DESIGN-OF-THE-PAGE)
 
-[LAUNCH YOUR SITE](#LAUNCH-YOUR-SITE)
-
-[SET UP DOMAIN & SKIP PURCHASES](#SET-UP-DOMAIN-&-SKIP-PURCHASES)
-
-[SETTING UP PLAN](#SETTING-UP-PLAN)
-
 [MENUS CREATION](#MENUS-CREATION)
 
 [NAMING MENUS](#NAMING-MENUS)
 
 [ADDING MENU ITEMS](#ADDING-MENU-ITEMS)
 
-[BLOG PAGE](#BLOG-PAGE)
+[LAUNCH YOUR SITE](#LAUNCH-YOUR-SITE)
+
+[SET UP DOMAIN & SKIP PURCHASES](#SET-UP-DOMAIN-&-SKIP-PURCHASES)
+
+[SETTING UP PLAN](#SETTING-UP-PLAN)
+
+[WEBSITE](#WEBSITE)
 
 [REFERENCES](#REFERENCES)
 
@@ -185,12 +185,20 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ## **ADDING MENU ITEMS**
 1. By clicking on **Add item** button, now start adding the page links to your website.
-1. After adding all page links either you can choose Reorder button or drag and drop to reorder the page links.
+1. After adding all page links either you can choose **Reorder** button or drag and drop to reorder the page links.
+1. Click on **Save changes**, to save all the changes you have made to your website.
 
 ![Add menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.3%20Add%20menu%20items.jpg)
 
+* After saving, you can see the preview of your site on the right hand side as shown below:
+
+
+![Blog](https://github.com/ChinjuPrasanth/Assignments/blob/main/15%20Blog%20Page.jpg)
+
 # **LAUNCH YOUR SITE**
-* Goto My Home and click the option "Launch your site to the world".
+1.  Close the Menu window, it will automatically goes to the home page. Select **"My Home"** from the dashboard and click on **"Launch your site to the world"** option appearing at the left side bottom of the page.
+1. After launching your site you can click on Visit Site button to preview the website you have created.
+
 ![Launch site](https://github.com/ChinjuPrasanth/Assignments/blob/main/10%20Launch%20your%20site.jpg)
 
 ### **SET UP DOMAIN & SKIP PURCHASES**
@@ -202,13 +210,15 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 * Select the option, "Start with a free site". Your site get launched successfully.
 ![Choose plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/12Choose%20a%20plan.jpg)
 
+* Your site has been succesfully launched.
+
 ![Launched](https://github.com/ChinjuPrasanth/Assignments/blob/main/13%20Launch%20site.jpg)
 
 
-# **BLOG PAGE**
-* Your final Blog page is ready, Now you can edit the contents in it.
+# **WEBSITE**
+* Your final web page is ready, now you can start your blogging journey.
 
-![Blog](https://github.com/ChinjuPrasanth/Assignments/blob/main/15%20Blog%20Page.jpg)
+![WEBSITE](https://github.com/ChinjuPrasanth/Assignments/blob/main/15%20Blog%20Page.jpg)
 
 # **REFERENCES**
 [Introduction to WordPress Tutorial](https://www.youtube.com/watch?v=RICGCBCyrG0&t=3009s)
