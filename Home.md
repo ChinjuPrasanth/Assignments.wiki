@@ -128,7 +128,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ## **TO CREATE ABOUT ME PAGE**
 * Click on "Add New page" and select About me page layout as below:
 
-![About me page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
+![About me page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.2%20About.jpg)
 
 ## **PUBLISHING ABOUT ME PAGE**
 * After selecting the layout for your page, on the right side corner your can see the **publish** option.
