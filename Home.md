@@ -70,7 +70,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
 
-* This is the Login page, Click on the Login link appearing at the top right corner of the page.
+* This is the Login page, Click on the Login link appearing at the top right corner of the page to create an account.
 
 ![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
 
