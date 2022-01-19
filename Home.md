@@ -29,9 +29,9 @@
 
 [CREATING PORTFOLIO PAGE](#CREATING-PORTFOLIO-PAGE)
 
-[BLOG PAGE](#BLOG-PAGE)
+[CREATING BLOG PAGE](#CREATING-BLOG-PAGE)
 
-[CONTACT PAGE](#CONTACT-PAGE)
+[CREATING CONTACT PAGE](#CREATING-CONTACT-PAGE)
 
 [TO CHANGE THE DESIGN OF THE PAGE](#TO-CHANGE-THE-DESIGN-OF-THE-PAGE)
 
@@ -152,11 +152,11 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Portfolio page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.7%20Public%20Portfolio%20page.jpg)
 
-### **BLOG PAGE**
+### **CREATING BLOG PAGE**
 
 ![Blog Page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.8%20BlogPage.jpg)
 
-### **CONTACT PAGE**
+### **CREATING CONTACT PAGE**
 
 ![Contact](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
 
