@@ -173,13 +173,20 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Add Menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.2%20primary.jpg)
 
+# **MENUS CREATION**
+* From the Home page, select Appearance-Customize then choose Menus. select "Create New Menus" option.
 
-![Menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.3%20add%20item.jpg)
+![Create menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.1%20Create%20new%20menu.jpg)
 
-* After adding all the pages, now you can reorder the pages.
+## **NAMING MENUS**
+* Type "Top Main Menu" at the Menu Name textbox and select the option "Primary"and click on "Next".
 
-![Items](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.4%20add%20items.jpg)
-![Reorder](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.5%20reorder.jpg)
+![Menu Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.2%20Menu%20name.jpg)
+
+## **ADDING MENU ITEMS**
+* Choose the menu items which you want to add in your home page, reorder it and save the changes.
+
+![Add menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.3%20Add%20menu%20items.jpg)
 
 # **LAUNCH YOUR SITE**
 * Goto My Home and click the option "Launch your site to the world".
@@ -196,20 +203,6 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Launched](https://github.com/ChinjuPrasanth/Assignments/blob/main/13%20Launch%20site.jpg)
 
-# **MENUS CREATION**
-* From the Home page, select Appearance-Customize then choose Menus. select "Create New Menus" option.
-
-![Create menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.1%20Create%20new%20menu.jpg)
-
-## **NAMING MENUS**
-* Type "Top Main Menu" at the Menu Name textbox and select the option "Primary"and click on "Next".
-
-![Menu Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.2%20Menu%20name.jpg)
-
-## **ADDING MENU ITEMS**
-* Choose the menu items which you want to add in your home page, reorder it and save the changes.
-
-![Add menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.3%20Add%20menu%20items.jpg)
 
 # **BLOG PAGE**
 * Your final Blog page is ready, Now you can edit the contents in it.
