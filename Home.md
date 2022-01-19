@@ -1,74 +1,84 @@
 # **TABLE OF CONTENTS**
-[Search for WordPress.com](#Search-for-WordPress.com)
+[INTRODUCTION TO WORDPRESS.COM](#INTRODUCTION-TO-WORDPRESS-.COM)
+
+[Search for WordPress.com](#Search-for-WordPress-.com)
 
 [Login Page](#Login-Page)
 
-[Choose your Domain name](#Choose-your-Domain-name)
+[Choose your Domain name](#Set-up-a-Domain-name)
 
 
 
  **Guidelines to Publish a Blog on WordPress.com**
+# **INTRODUCTION TO WORDPRESS.COM**
+1.  WordPress is free and open-source platform and it is referred to as a Content Management System (CMS).
+1. It presents the maximum incredible way of making websites and blogs.
+1. The most important feature of wordpress is that you can create a dynamic website with no programming and design skill.
+1. It is Multilingual, which permits users to translate their content in their own language.
+1. Users can easily work on designing themes and customization.
+
+ 
 
 _To start your blogging journey, you can use the WordPress.com website. These are the steps to create a new blog and start writing:_
 
-# **Search for WordPress.com**
+# **SEARCH FOR WORDPRESS.COM**
 * Open any Internet Browser(Google chrome/Internet Explorer) and search for WordPress.com.
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
 * Open the WordPress Login link from the search list then click on Login link appearing at the top right corner of the page.
 ![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
-# **Login Page**
+# **LOGIN PAGE**
 * Login page will get opened, now you have to type your Username,Password and a valid Email id that has not already been for creating a WordPress account.
 * If you need an email address for use with wordpress, there are many email services to choose from.
 * Pick a username in the second textbox. This should be just an unique as your email address.
 * Finally, enter a strong password that is hard to guess. If you are afraid of remembering the password, store it in a password manager.
 * Select create your account button, after filling out all the textboxes.
 ![Login Window](https://github.com/ChinjuPrasanth/Assignments/blob/main/02Login.jpg)
-# **Choose your Domain name**
+## **SET UP A DOMAIN NAME**
 * Choose a domain name which is recommended automatically and you should choose the **free** option. 
 
 
 ![Domain Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/03Domain%20name.jpg)
-# **Choose a Plan**
+## **SETTING UP A PLAN**
 * You have to select **"Start with a free site"** link.
 ![Choose a plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/04Plan.jpg)
-# **Dashboard of the site**
+# **SITE DASHBOARD**
 * The Dashboard is the first screen you see when you log into the administration area of your blog.
 * The main idea of the dashboard is to give you a place where you can get an at-a-glance overview of what's happening with you blog.
 * Once you first login to the account you can see the dashboard:
 ![Dashboard](https://github.com/ChinjuPrasanth/Assignments/blob/main/05Dashboard.jpg)
-# **Site Name**
+## **NAMING A SITE**
 * Click on **Name your Site** and type a title for your site for eg: **Blogging Journey** and click on save it.
 ![Name your site](https://github.com/ChinjuPrasanth/Assignments/blob/main/06Site%20Name.jpg)
-# **Confirm your Email id**
+## **EMAIL ID CONFIRMATION**
 * Once you complete the sign up go to your email and click on the email confirmation from wordpress to activate your account.
 * This step is only for confirming your email id.
 ![Email Confirmation](https://github.com/ChinjuPrasanth/Assignments/blob/main/07%20Confirm%20Emailid.jpg)
-# **Adding New Pages**
+# **ADDING NEW PAGES**
 * To add new pages to your site, click on **Pages** option appearing on the left pane and **"select Add new pages option"** as shown below:
 * By selecting the option "Add New Pages", you can add any number of pages to your site.
 ![Adding new pages](https://github.com/ChinjuPrasanth/Assignments/blob/main/08%20Add%20New%20Pages.jpg)
-##  **Adding Layout for Pages**
+##  ** ADD PAGE LAYOUT**
 * To add page layouts click on "Add Pages", there you can select any layout for your page.
 ![Page layout](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
-## **Creating About me page**
+## **TO CREATE ABOUT ME PAGE**
 * Click on "Add New page" and select About me page layout as below:
 ![About me page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
-## **Publishing About me page**
+## **PUBLISHING ABOUT ME PAGE**
 * When you select the layout for your page, on the right side corner your can see the public option.
 * Select "Publish option" , the page will get published.
 ![Publishing a page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.4%20Publish.jpg)
-## **Creating Services Page**
+## **TO CREATE SERVICE PAGE**
 * To create a Services page, select Add new page and from the left pane choose Services.
 ![Service page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.5Service%20page.jpg)
-## **Publishing Services page**
+## **PUBLISHING SERVICE PAGE**
 * Select the "Publish Option to publish a page in which you have created.
 ![Publishing services page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.6%20Publich%20Service%20Page.jpg)
 * The same way you can create and publish Blog page, Portfolio page and Contact page as given below:
-### **Portfolio page**
+### **CREATING PORTFOLIO PAGE**
 ![Portfolio page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.7%20Public%20Portfolio%20page.jpg)
-### **Blog page**
+### **BLOG PAGE**
 ![Blog Page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.8%20BlogPage.jpg)
-### **Contact page**
+### **CONTACT PAGE**
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.9%20Contact%20page.jpg)
 # **Changing the Design of the page**
 * To change the design of the page goto home page and select "Appearance" option and click on "Customize".
@@ -89,32 +99,32 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.4%20add%20items.jpg)
 ![](https://github.com/ChinjuPrasanth/Assignments/blob/main/9.5%20reorder.jpg)
-### **Launch your site**
+# **LAUNCH YOUR SITE**
 * Goto My Home and click the option "Launch your site to the world".
 ![Launch site](https://github.com/ChinjuPrasanth/Assignments/blob/main/10%20Launch%20your%20site.jpg)
-### **Choose Domain & Skip Purchase**
+### **SET UP DOMAIN & SKIP PURCHASES**
 * When you launch your site again it will ask for the domain name, Choose "Skip Purchase" option.
 
 ![Skip purchase(https://github.com/ChinjuPrasanth/Assignments/blob/main/11%20choose%20domain.jpg)
 
-### **Choose a plan**
+### **SETTING UP PLAN**
 * Select the option, "Start with a free site". Your site get launched successfully.
 ![Choose plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/12Choose%20a%20plan.jpg)
 
 ![Launched](https://github.com/ChinjuPrasanth/Assignments/blob/main/13%20Launch%20site.jpg)
-### **To Create Menus**
+# **MENUS CREATION**
 * From the Home page, select Appearance-Customize then choose Menus. select "Create New Menus" option.
 
 ![Create menus](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.1%20Create%20new%20menu.jpg)
-### **Naming Menus**
+## **NAMING MENUS**
 * Type "Top Main Menu" at the Menu Name textbox and select the option "Primary"and click on "Next".
 
 ![Menu Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.2%20Menu%20name.jpg)
-### **Adding Menu items**
+## **ADDING MENU ITEMS**
 * Choose the menu items which you want to add in your home page, reorder it and save the changes.
 
 ![Add menu items](https://github.com/ChinjuPrasanth/Assignments/blob/main/14.3%20Add%20menu%20items.jpg)
-### **Blog Page**
+# **BLOG PAGE**
 * Your final Blog page is ready, Now you can edit the contents in it.
 
 ![Blog](https://github.com/ChinjuPrasanth/Assignments/blob/main/15%20Blog%20Page.jpg)
