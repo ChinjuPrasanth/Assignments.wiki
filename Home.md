@@ -9,7 +9,7 @@
 
 [SETTING UP A PLAN](#SETTING-UP-A-PLAN)
 
-[SITE DASHBOARD](#SITE-DASHBOARD)
+[HOME PAGE](#HOME-PAGE)
 
 [NAMING A SITE](#NAMING-A-SITE)
 
@@ -80,7 +80,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ## _Steps to create an account in wordpress_
 * If you need an email address for use with wordpress, there are many email services to choose from and check the availability of the email.
 * Pick a username in the second textbox. This should be just an unique as your email address.
-* Finally, enter a strong password that is hard to guess. If you are afraid of remembering the password, store it in a password manager.
+* Finally, enter a strong password that is hard to guess.
 * Select create your account button, after filling out all the textboxes.
 
 ![Login Window](https://github.com/ChinjuPrasanth/Assignments/blob/main/02Login.jpg)
@@ -92,14 +92,14 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![Domain Name](https://github.com/ChinjuPrasanth/Assignments/blob/main/03Domain%20name.jpg)
 
 ## **SETTING UP A PLAN**
-* You have to select **"Start with a free site"** link.
+* You have to choose a plan by clicking on  **"Start with a free site"** link.
 
 ![Choose a plan](https://github.com/ChinjuPrasanth/Assignments/blob/main/04Plan.jpg)
 
-# **SITE DASHBOARD**
-* The Dashboard is the first screen you see when you log into the administration area of your blog.
-* The main idea of the dashboard is to give you a place where you can get an at-a-glance overview of what's happening with you blog.
-* Once you first login to the account you can see the dashboard:
+# **HOME PAGE**
+* The HOME PAGE is the first screen you see when you log into the administration area of your blog.
+* The main idea of the dashboard is to give you a place where you can get an at-a-glance overview of what's happening with your blog.
+* Once you first login to the account you can see the home page:
 
 ![Dashboard](https://github.com/ChinjuPrasanth/Assignments/blob/main/05Dashboard.jpg)
 
