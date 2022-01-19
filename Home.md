@@ -70,7 +70,7 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 
 ![Google Search](https://github.com/ChinjuPrasanth/Assignments/blob/main/00Wordpress%20link.jpg)
 
-* Click on Login link appearing at the top right corner of the page.
+* This the Login page, Click on the Login link appearing at the top right corner of the page.
 
 ![Startup page](https://github.com/ChinjuPrasanth/Assignments/blob/main/01Startup%20page.jpg)
 
@@ -183,10 +183,11 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 # **LAUNCH YOUR SITE**
 * Goto My Home and click the option "Launch your site to the world".
 ![Launch site](https://github.com/ChinjuPrasanth/Assignments/blob/main/10%20Launch%20your%20site.jpg)
+
 ### **SET UP DOMAIN & SKIP PURCHASES**
 * When you launch your site again it will ask for the domain name, Choose "Skip Purchase" option.
 
-![Skip purchase(https://github.com/ChinjuPrasanth/Assignments/blob/main/11%20choose%20domain.jpg)
+![Skip purchase](https://github.com/ChinjuPrasanth/Assignments/blob/main/11%20choose%20domain.jpg)
 
 ### **SETTING UP PLAN**
 * Select the option, "Start with a free site". Your site get launched successfully.
