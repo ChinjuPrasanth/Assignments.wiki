@@ -131,8 +131,8 @@ _To start your blogging journey, you can use the WordPress.com website. These ar
 ![About me page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.1%20Add%20page%20layout.jpg)
 
 ## **PUBLISHING ABOUT ME PAGE**
-* When you select the layout for your page, on the right side corner your can see the public option.
-* Select "Publish option" , the page will get published.
+* After selecting the layout for your page, on the right side corner your can see the **publish** option.
+* Select **Publish** option , then the page will get published.
 
 ![Publishing a page](https://github.com/ChinjuPrasanth/Assignments/blob/main/8.4%20Publish.jpg)
 
